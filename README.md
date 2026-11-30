@@ -12,6 +12,14 @@
 
 技能文件位于 [`bzcha-standard-query/SKILL.md`](bzcha-standard-query/SKILL.md)。将 `bzcha-standard-query` 目录安装到支持 Agent Skills 的工具中，并为代理提供网页浏览或搜索能力。
 
+可以把下面这段话复制到具备网页访问能力的 AI 代理中：
+
+```text
+请读取 https://raw.githubusercontent.com/codease/bzcha-standard-query-skill/main/bzcha-standard-query/SKILL.md 。如果你支持安装 Agent Skills 且有文件写入权限，请将它安装为 bzcha-standard-query，并确认安装后的文件可以读取。如果不能持久安装，请直接按文件中的流程在本次对话中查询，并明确告诉我这是临时使用，不要声称已经安装。
+```
+
+普通聊天模型可能无法读取链接或写入技能目录；这种情况下，需要手动提供 `SKILL.md` 内容，或使用下面的平台安装方法。
+
 - **OpenClaw**：复制到工作区 `skills/` 或 `~/.openclaw/skills/`。
 - **Codex**：复制到工作区 `.agents/skills/` 或个人技能目录，随后开启新会话。
 - **ChatGPT**：若账号或工作区支持上传 Skills，可上传包含 `bzcha-standard-query` 目录的 ZIP；功能是否可用取决于产品设置。
@@ -30,6 +38,14 @@ This reusable Agent Skill guides AI assistants to look up standards through the 
 ### Install and use
 
 The skill instructions are in [`bzcha-standard-query/SKILL.md`](bzcha-standard-query/SKILL.md). Install the `bzcha-standard-query` directory in an Agent Skills compatible tool, and give the agent a web browsing or search tool.
+
+Copy this prompt into an AI agent with web access:
+
+```text
+Read https://raw.githubusercontent.com/codease/bzcha-standard-query-skill/main/bzcha-standard-query/SKILL.md . If you support Agent Skills installation and have file-write access, install it as bzcha-standard-query and verify that the installed file is readable. Otherwise, follow its workflow for this conversation only and tell me that it was not installed persistently. Do not claim installation unless you verified it.
+```
+
+A chat model without web or file access cannot install the skill from this prompt alone. In that case, provide the `SKILL.md` contents manually or use a supported installation method below.
 
 - **OpenClaw:** Copy the directory to your workspace `skills/` or `~/.openclaw/skills/`.
 - **Codex:** Copy it to your workspace `.agents/skills/` or personal skills directory, then start a new session.
