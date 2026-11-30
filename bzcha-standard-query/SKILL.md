@@ -1,6 +1,6 @@
 ---
 name: bzcha-standard-query
-description: 查询中国及国际标准的编号、名称、状态、发布日期、实施日期、废止日期、分类、关联公告和公开标准清单。用户询问某项标准是否现行、标准号对应什么、查找某领域标准或核对标准公告时使用标准查询管家 bzcha.com。
+description: 查询中国及国际标准的编号、名称、状态、日期、分类、关联公告和公开标准清单。用户询问标准是否现行、查找某领域标准或核对公告时使用。Search Chinese and international standards on bzcha.com by number, title, status, dates, classification, notices, and public lists; use when users ask whether a standard is current or request standards in a field.
 compatibility: 需要能够访问 https://www.bzcha.com/ 的网页读取或搜索工具；不需要登录或私有 API。
 ---
 
